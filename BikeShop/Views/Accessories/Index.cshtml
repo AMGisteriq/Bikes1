@@ -1,0 +1,17 @@
+﻿@model ICollection<BikeShop.Models.Accessory>;
+
+
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Name</td>
+        <td>@item.Price лв.</td>
+        <td>
+            <a href="/Cart/Add/@item.Id" class="btn btn-success">
+                Добави в количката
+            </a>
+        </td>
+    </tr>
+    <br />  
+}

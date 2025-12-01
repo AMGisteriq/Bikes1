@@ -1,0 +1,88 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- 🔹 НАВИГАЦИОНЕН БАР -->
+
+<!-- 🔹 СЕКЦИЯ "ДОБРЕ ДОШЛИ" -->
+<section id="home" style="
+    height:100vh;
+    background:linear-gradient(to right, #1e3c72, #2a5298);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-family:'Segoe UI', sans-serif;
+    padding-top:60px;">
+
+    <h1 style="
+        font-size:70px;
+        font-weight:bold;
+        background:linear-gradient(to right, red,orange, yellow, green, cyan, blue, violet);
+        -webkit-background-clip:text;
+        color:transparent;
+        margin-bottom:10px;">
+        Добре дошли!
+    </h1>
+
+    <p style="font-size:22px; max-width:700px;">
+        В моя магазин има само качество! 🚲
+        <br>Който  разбира — да не ми пречи на бизнеса 😎
+    </p>
+</section>
+
+<!-- 🔹 СЕКЦИЯ "ПРОДУКТИ" -->
+<section id="products" style="
+    background-color:#f5f5f5;
+    padding:80px 0;
+    font-family:'Segoe UI', sans-serif;">
+
+    <h2 style="text-align:center; color:#1e3c72; font-size:40px;">Нашите продукти</h2>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:50px;">
+        <!-- Продукт 1 -->
+        <div style="background-color:white; border-radius:10px; width:250px; padding:20px; text-align:center; box-shadow:0 0 15px rgba(0,0,0,0.1); transition:transform 0.3s;">
+            <img src="images/planinski-velosiped.jpg" alt="Планинско колело" style="width:100%; border-radius:10px;">
+            <h3>Планинско колело</h3>
+            <p>Цена: 750 лв.</p>
+            <button style="background-color:#2a5298; color:white; border:none; padding:10px 15px; border-radius:5px;">Добави в количката</button>
+        </div>
+
+        <!-- Продукт 2 -->
+        <div style="background-color:white; border-radius:10px; width:250px; padding:20px; text-align:center; box-shadow:0 0 15px rgba(0,0,0,0.1); transition:transform 0.3s;">
+            <img src="/images/kolelo.jpg" alt="Градско колело" style="width:100%; border-radius:10px;">
+            <h3>Градско колело</h3>
+            <p>Цена: 620 лв.</p>
+            <button style="background-color:#2a5298; color:white; border:none; padding:10px 15px; border-radius:5px;">Добави в количката</button>
+        </div>
+
+        <!-- Продукт 3 -->
+        <div style="background-color:white; border-radius:10px; width:250px; padding:20px; text-align:center; box-shadow:0 0 15px rgba(0,0,0,0.1); transition:transform 0.3s;">
+            <img src="images/detsko-kolelo-s-pedali-challenge-18-byox.jpg" alt="Детско колело" style="width:100%; border-radius:10px;">
+            <h3>Детско колело</h3>
+            <p>Цена: 390 лв.</p>
+            <button style="background-color:#2a5298; color:white; border:none; padding:10px 15px; border-radius:5px;">Добави в количката</button>
+        </div>
+    </div>
+</section>
+
+<!-- 🔹 СЕКЦИЯ "ЗА НАС" -->
+<section id="about" style="padding:80px; background:white; text-align:center; font-family:'Segoe UI', sans-serif;">
+    <h2 style="color:#1e3c72; font-size:40px;">За нас</h2>
+    <p style="max-width:700px; margin:20px auto; font-size:18px; color:#333;">
+        BikeWorld е създаден с любов към колоезденето.
+        Предлагаме висококачествени велосипеди и аксесоари за всички възрасти и стилове на каране.
+        Нашата цел е всеки клиент да намери идеалното колело за себе си.
+    </p>
+</section>
+
+<!-- 🔹 СЕКЦИЯ "КОНТАКТИ" -->
+<section id="contact" style="padding:80px; background-color:#eaeaea; text-align:center; font-family:'Segoe UI', sans-serif;">
+    <h2 style="color:#1e3c72; font-size:40px;">Контакти</h2>
+    <p style="font-size:20px;">📞 Телефон: 0888 123 456 | ✉️ Email: info@bikeworld.bg</p>
+    <p style="margin-top:20px;">📍 Адрес: София, бул. Колело 7</p>
+</section>
+
+<!-- 🔹 ФУУТЪР -->

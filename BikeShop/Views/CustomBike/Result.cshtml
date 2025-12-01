@@ -1,0 +1,13 @@
+﻿@model BikeShop.Models.CustomBike
+
+<h2>Твоето колело е готово!</h2>
+
+<p><strong>Рамка:</strong> @Model.FrameType</p>
+<p><strong>Размер гуми:</strong> @Model.WheelSize</p>
+<p><strong>Цвят:</strong> @Model.Color</p>
+<p><strong>Скорости:</strong> @Model.GearType</p>
+<p><strong>Аксесоари:</strong> @Model.Accessories</p>
+
+<h3>Крайна цена: <span style="color:green">@Model.Price лв.</span></h3>
+
+<a asp-action="Create" class="btn btn-primary">Създай ново колело</a>

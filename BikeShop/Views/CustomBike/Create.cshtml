@@ -1,0 +1,44 @@
+﻿@model BikeShop.Models.CustomBike
+
+<h2>Създай своето колело</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Рамка:</label>
+        <select asp-for="FrameType">
+            <option>Алуминий</option>
+            <option>Карбон</option>
+            <option>Стомана</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Размер на гуми:</label>
+        <select asp-for="WheelSize">
+            <option>26"</option>
+            <option>27.5"</option>
+            <option>29"</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Цвят:</label>
+        <input asp-for="Color" type="text" />
+    </div>
+
+    <div>
+        <label>Скорости:</label>
+        <select asp-for="GearType">
+            <option>Shimano</option>
+            <option>SRAM</option>
+            <option>Microshift</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Аксесоари:</label>
+        <input asp-for="Accessories" type="text" placeholder="фар, звънец..." />
+    </div>
+
+    <button type="submit">Създай колело</button>
+</form>

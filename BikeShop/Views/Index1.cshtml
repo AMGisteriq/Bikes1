@@ -1,0 +1,21 @@
+﻿@model List<BikeShop.Models.CartItem>
+
+<h2>Количка</h2>
+<table>
+    <tr>
+        <th>Продукт</th>
+        <th>Количество</th>
+        <th>Цена</th>
+        <th>Действие</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Product.Name</td>
+            <td>@item.Quantity</td>
+            <td>@item.Product.Price</td>
+            <td>
+                <a asp-action="RemoveFromCart" asp-route-id="@item.Product.Id">Премахни</a>
+            </td>
+        </tr>
+    }
