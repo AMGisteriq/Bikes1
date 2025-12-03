@@ -1,6 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\BikeShop",
+    "\\BikeShop\\Views",
+    "\\BikeShop\\Views\\Bikes"
   ],
+  "SelectedNode": "\\BikeShop\\Views\\Bikes\\Details.cshtml",
   "PreviewInSolutionExplorer": false
 }
