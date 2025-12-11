@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BikeShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd4b793426e27c22eb5d0c4742a5788466150b97")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7af838617272ef64ea3956e9b02f803baa4cf306")]
 [assembly: System.Reflection.AssemblyProductAttribute("BikeShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BikeShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
